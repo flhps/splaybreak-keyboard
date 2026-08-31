@@ -1,3 +1,5 @@
+
+
 # SplayBreak
 
 _A simple but versatile 36-key split ergonomic wireless keyboard._
@@ -35,7 +37,7 @@ A big focus was to keep this keyboard somewhat simple and cheap. That is why it 
 For flexibility (and cost reduction), the PCB is reversible. It means you need to order less and any PCB you have left can replace one that you accidentally destroyed. Also, the PCB has support for MX switches and Choc v1 switches. That would enable the use of this PCB for a super thin travel option.
 
 There are only two thumb keys, because they would increase the design's footprint by a lot if they were to be positioned comfortably. The current inner thumb key is the resting position, meaning a third one would have to be even more toward the inside. However, I wanted to create a somewhat compact key arrangement and case.
-Instead, the extra thumb key is moved to the pinky. This emulates the extra outer keys like tab or enter on a conventional keyboard an is intended to make it easier for people who frequently switch between conventional and split keyboards. It also makes switching from a conventional keyboard to this one easier.
+Instead, the extra thumb key is moved to the pinky. This emulates the extra outer keys like tab or enter on a conventional keyboard and is intended to make it easier for people who frequently switch between conventional and split keyboards. It also makes switching from a conventional keyboard to this one easier.
 
 This project features two different keyboard models, which only differ in assembly instructions and the provided case files, which are FDM-printable. I was never a big fan of the very gritty designs featuring lots of open electronics, so I designed some fully enclosed cases.
 
